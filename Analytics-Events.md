@@ -10,9 +10,9 @@
 ## Clicking a Results Page Link
 ```
 {
-  type: 'click',
+  action: 'click',
   target: 'results_page_link',
-  pagename: '/about-cancer/treatment/clinical-trials/search/r',
+  page: '/about-cancer/treatment/clinical-trials/search/r',
   data: {
     resultsPosition: 5
   }
