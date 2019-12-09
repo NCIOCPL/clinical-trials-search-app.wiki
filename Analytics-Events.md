@@ -3,6 +3,11 @@
 ## Clicking a Results Page Link
 ```
 {
-  type: 
+  type: 'click',
+  target: 'results_page_link',
+  pagename: '/about-cancer/treatment/clinical-trials/search/r',
+  data: {
+    resultsPosition: 5
+  }
 }
 ```
