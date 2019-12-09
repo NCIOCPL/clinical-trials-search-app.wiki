@@ -1,4 +1,11 @@
 
+# Search Page
+
+# Results Page
+
+## Page Load
+```
+```
 
 ## Clicking a Results Page Link
 ```
