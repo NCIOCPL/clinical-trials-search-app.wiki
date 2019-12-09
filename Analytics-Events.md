@@ -11,7 +11,7 @@
 ```
 {
   action: 'click',
-  target: 'results_page_link',
+  source: 'results_page_link',
   page: '/about-cancer/treatment/clinical-trials/search/r',
   data: {
     resultsPosition: 5
