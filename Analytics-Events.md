@@ -82,10 +82,10 @@
   source: 'print_selected_button',
   data: {
     formType: 'basic|advanced',
-    buttonPos: 'top|???',
+    buttonPos: 'top|bottom',
     selectAll: true,
     selectedCount: 10,
-    pagesWithSelected: [2]
+    pagesWithSelected: [2,3]
   }
 }
 ```
