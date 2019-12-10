@@ -24,7 +24,8 @@
 {
   action: 'click',
   data: {
-    formType: 'basic|advanced'
+    formType: 'basic|advanced',
+    status: 'abandon|complete|display|start'
   },
   source: 'find_trials_button'
 }
