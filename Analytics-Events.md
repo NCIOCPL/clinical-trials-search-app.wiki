@@ -1,5 +1,4 @@
-
-# Search Page
+# Page Load Events
 ## Basic Page Load
 ```
 {
@@ -17,7 +16,10 @@
 }
 ```
 
-## Search Form completes
+# Click Events 
+## Search Page
+
+### Search Form completes
 ```
 {
   action: 'click',
@@ -28,13 +30,13 @@
 }
 ```
 
-# Results Page
+## Results Page
 
-## Page Load
+### Page Load
 ```
 ```
 
-## Clicking a Results Page Link
+### Clicking a Results Page Link
 ```
 {
   action: 'click',
@@ -46,8 +48,8 @@
 }
 ```
 
-## Print Results
-### Click on Print Results - with selections
+### Print Results
+#### Click on Print Results - with selections
 ```
 {
   action: 'click',
@@ -62,7 +64,7 @@
 }
 ```
 
-### Click on Print Results - No selections
+#### Click on Print Results - No selections
 ```
 {
   action: 'click',
@@ -73,7 +75,7 @@
 }
 ```
 
-### Max Selection Limit Reached
+#### Max Selection Limit Reached
 ```
 {
   action: 'click'
