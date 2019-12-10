@@ -50,7 +50,7 @@
   action: 'click',
   data: {
     formType: 'basic|advanced',
-    status: 'abandon|complete'
+    status: 'complete|error'
   },
   source: 'find_trials_button'
 }
