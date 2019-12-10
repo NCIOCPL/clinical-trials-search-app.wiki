@@ -1,5 +1,22 @@
 
 # Search Page
+## Basic Page Load
+```
+{
+  action: 'pageLoad',
+  data: null, //for now
+  page: 'basic_search'
+}
+```
+## Advanced Page Load
+```
+{
+  action: 'pageLoad',
+  data: null, //for now
+  page: 'advanced_search'
+}
+```
+
 ## Search Form completes
 ```
 {
