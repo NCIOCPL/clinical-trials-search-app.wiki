@@ -45,8 +45,9 @@
 ## Search Page
 
 ### Search Form submission
-```
+
 ### form submission complete
+```
 {
   action: 'click',
   data: {
@@ -55,7 +56,9 @@
   },
   source: 'find_trials_button'
 }
+```
 ### form has error on click
+```
 {
   action: 'click',
   data: {
