@@ -46,11 +46,22 @@
 
 ### Search Form submission
 ```
+### form submission complete
 {
   action: 'click',
   data: {
     formType: 'basic|advanced',
-    status: 'complete|error'
+    status: 'complete'
+  },
+  source: 'find_trials_button'
+}
+### form has error on click
+{
+  action: 'click',
+  data: {
+    formType: 'basic|advanced',
+    status: 'error',
+    message: 'attempted form submit with errors'
   },
   source: 'find_trials_button'
 }
