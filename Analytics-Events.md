@@ -1,5 +1,15 @@
 
 # Search Page
+## Search Form completes
+```
+{
+  action: 'click',
+  data: {
+    formType: 'basic|advanced'
+  },
+  source: 'find_trials_button'
+}
+```
 
 # Results Page
 
