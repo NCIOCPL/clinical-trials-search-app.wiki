@@ -15,6 +15,31 @@
   page: 'advanced_search'
 }
 ```
+## Results Page Load
+```
+{
+  action: 'pageLoad',
+  data: TBD, //for now
+  page: 'results'
+}
+```
+## Description Page Load
+```
+{
+  action: 'pageLoad',
+  data: TBD, //for now
+  page: 'trial_description'
+}
+```
+## Error Page Load
+```
+{
+  action: 'pageLoad',
+  data: TBD, //for now
+  page: 'error_page'
+}
+```
+
 
 # Click Events 
 ## Search Page
