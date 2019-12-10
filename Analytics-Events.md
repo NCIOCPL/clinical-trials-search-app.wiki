@@ -19,7 +19,7 @@
 # Click Events 
 ## Search Page
 
-### Search Form completes
+### Search Form submission
 ```
 {
   action: 'click',
