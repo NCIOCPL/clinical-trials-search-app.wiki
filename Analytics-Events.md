@@ -18,3 +18,42 @@
   }
 }
 ```
+
+## Print Results
+### Click on Print Results - with selections
+```
+{
+  action: 'click',
+  source: 'print_selected_button',
+  data: {
+    formType: 'basic|advanced',
+    buttonPos: 'top|???',
+    selectAll: true,
+    selectedCount: 10,
+    pagesWithSelected: [2]
+  }
+}
+```
+
+### Click on Print Results - No selections
+```
+{
+  action: 'click',
+  source: 'print_selected_none_selected_button',
+  data: {
+    formType: 'basic|advanced',
+  }
+}
+```
+
+### Max Selection Limit Reached
+```
+{
+  action: 'click'
+  source: 'print_selected_max_reached_button',
+  data: {
+    formType: 'basic|advanced',
+  }
+}
+```
+
