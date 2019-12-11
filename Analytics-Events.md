@@ -136,3 +136,25 @@
 }
 ```
 
+### Clicking on Start Over link
+```
+{
+  action: 'click',
+  data: {
+    formType: 'basic|advanced',
+  },
+  source: 'start_over_link'
+}
+```
+
+### Clicking on Try New Search link
+```
+{
+  action: 'click',
+  data: {
+    formType: 'basic|advanced',
+  },
+  source: 'try_a_new_search_link'
+}
+```
+
