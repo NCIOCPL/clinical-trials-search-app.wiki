@@ -91,6 +91,7 @@
   data: {
     pageNum: 1,
     resultsPosition: 5 //This should be 1 based and not 0 based.
+    formType: 'basic|advanced',
   }
 }
 ```
