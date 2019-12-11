@@ -136,7 +136,7 @@
 }
 ```
 
-### Clicking on Start Over link
+### Clicking on "Start Over" link
 ```
 {
   action: 'click',
@@ -147,7 +147,7 @@
 }
 ```
 
-### Clicking on Try New Search link
+### Clicking on "Try a new search" link
 ```
 {
   action: 'click',
