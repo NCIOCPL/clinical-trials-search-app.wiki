@@ -89,7 +89,8 @@
   source: 'results_page_link',
   page: '/about-cancer/treatment/clinical-trials/search/r',
   data: {
-    resultsPosition: 5
+    pageNum: 1,
+    resultsPosition: 5 //This should be 1 based and not 0 based.
   }
 }
 ```
