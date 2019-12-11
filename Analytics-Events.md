@@ -69,7 +69,7 @@
   source: 'find_trials_button'
 }
 ```
-### Clear Form Link (Advanced Search)
+### Clear Form Link ( Advanced Search )
 ```
 {
   action: 'click',
