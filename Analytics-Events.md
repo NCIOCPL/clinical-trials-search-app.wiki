@@ -117,6 +117,16 @@
 }
 ```
 
+### Clicking on _Modify Search Criteria_ link
+```
+{
+  action: 'click',
+  data: {
+    formType: 'basic|advanced',
+  },
+  source: 'modify_search_criteria_link'
+}
+```
 
 ***
 
