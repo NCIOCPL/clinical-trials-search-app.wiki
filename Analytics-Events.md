@@ -82,10 +82,6 @@
 
 ## Results Page
 
-### Page Load
-```
-```
-
 ### Clicking a Results Page Link
 ```
 {
@@ -97,6 +93,33 @@
   }
 }
 ```
+
+
+### Clicking on _Start Over_ link
+```
+{
+  action: 'click',
+  data: {
+    formType: 'basic|advanced',
+  },
+  source: 'start_over_link'
+}
+```
+
+### Clicking on _Try a new search_ link
+```
+{
+  action: 'click',
+  data: {
+    formType: 'basic|advanced',
+  },
+  source: 'try_a_new_search_link'
+}
+```
+
+
+***
+
 
 ### Print Results
 #### Click on Print Results - with selections
@@ -136,25 +159,4 @@
 }
 ```
 
-### Clicking on _Start Over_ link
-```
-{
-  action: 'click',
-  data: {
-    formType: 'basic|advanced',
-  },
-  source: 'start_over_link'
-}
-```
-
-### Clicking on _Try a new search_ link
-```
-{
-  action: 'click',
-  data: {
-    formType: 'basic|advanced',
-  },
-  source: 'try_a_new_search_link'
-}
-```
 
