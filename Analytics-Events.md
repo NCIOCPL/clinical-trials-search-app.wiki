@@ -46,7 +46,7 @@
 
 ### Search Form submission
 
-### form submission complete
+#### form submission complete
 ```
 {
   action: 'click',
@@ -57,7 +57,7 @@
   source: 'find_trials_button'
 }
 ```
-### form has error on click
+#### form has error on click
 ```
 {
   action: 'click',
@@ -67,6 +67,16 @@
     message: 'attempted form submit with errors'
   },
   source: 'find_trials_button'
+}
+```
+### Clear Form Link (Advanced Search)
+```
+{
+  action: 'click',
+  data: {
+    formType: 'advanced'
+  },
+  source: 'clear_form_link'
 }
 ```
 
