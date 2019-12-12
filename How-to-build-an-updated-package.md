@@ -12,21 +12,24 @@
 
 1. Create an empty directory.
 2. `git clone https://github.com/NCIOCPL/clinical-trials-search-app`
-3. `git checkout BRANCH_NAME` where `BRANCH_NAME` is the branch you are building from.
-4. `git checkout -b release/vX.YY.ZZZ`
+3. `cd clinical-trials-search-app`
+4. `git checkout BRANCH_NAME` where `BRANCH_NAME` is the branch you are building from.
+5. `git checkout -b release/vX.YY.ZZZ`
    * `X.YY.ZZZ` is the version you are creating. e.g. `0.12.4`.
    * Please do not use `X.YY.ZZZ` literally or we _will_ laugh at you.
-5. Verify that the `version` property in `package.json` reflects the previous version.
+6. Verify that the `version` property in `package.json` reflects the previous version.
    * So, if you're building `v0.12.4`, then the version property should have the value "0.12.3".
-6. Update the version by running `npm version VERSION`.
+7. Update the version by running `npm version VERSION`.
    * Depending on the which part of the version number is changing, `VERSION` will be one of the values, `major`, `minor`, or `patch`.
    * This command will create a new commit. You may use `git log` to verify that it succeeded.
-7. `git push -u origin BRANCH_NAME`
-8. `npm run test`
+8. `git push -u origin BRANCH_NAME`
+9. `npm run test`
    * If you are prompted whether to run all tests, **STOP**. Something is wrong.
      You should have be doing these steps in a brand new clone.
    * If the tests fail, **STOP**. Something is wrong. Tests should have been working in the feature
      branch before you started the build.
-9. `npm run build`
-10. `npm publish`
-11. Go to [the repo's package tab](https://github.com/NCIOCPL/clinical-trials-search-app/packages) and verify that the package has been published with the new version number.
+10. `npm run build`
+11. `npm publish`
+12. Go to [the repo's package tab](https://github.com/NCIOCPL/clinical-trials-search-app/packages) and verify that the package has been published with the new version number.
+13. `cd ..`
+14. `rm -rf clinical-trials-search-app`
