@@ -27,7 +27,9 @@
 ```
 {
   action: 'pageLoad',
-  data: TBD, //for now
+  data: {
+    nctId: 'NCTxxxxxxx',
+  },
   page: 'trial_description'
 }
 ```
