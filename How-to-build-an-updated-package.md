@@ -2,7 +2,7 @@
 
 * You must have a [GitHub Personal Access Token](https://github.com/settings/tokens) with the `repo`, `read:packages`, and `write:packages` scopes.
 * You should be logged in to NPM:
-  1. Run `npm login --registry=https://npm.pkg.github.com
+  1. Run `npm login --registry=https://npm.pkg.github.com`
   2. For the username prompt, enter your _GitHub_ account name.
   3. For the password prompt, enter the value of the Personal Access Token.
   4. For the email address, enter your account's _public_ email address.
