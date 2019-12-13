@@ -18,7 +18,7 @@
    1. `npm ci` to install packages from package-lock.json
    1. `CI=true npm test`
       * If the tests fail, **STOP**. Something is wrong. Tests should have been working in the feature branch before you started the build.
-5. `git checkout -b release/vX.YY.ZZZ`
+5. (I don't think we should do this step --Bryan)`git checkout -b release/vX.YY.ZZZ`
    * `X.YY.ZZZ` is the version you are creating. e.g. `0.12.4`.
    * Please do not use `X.YY.ZZZ` literally or we _will_ laugh at you.
 6. Verify that the `version` property in `package.json` reflects the previous version.
