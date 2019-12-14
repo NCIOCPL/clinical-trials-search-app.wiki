@@ -19,7 +19,13 @@
 ```
 {
   action: 'pageLoad',
-  data: TBD, //for now
+  data: {
+    formType: 'basic|advanced',
+    formData: {
+      // The transformed form data from utilities/formToTrackingData.js
+    },
+    numResults: 10
+  }
   page: 'results'
 }
 ```
