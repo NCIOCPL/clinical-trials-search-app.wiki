@@ -84,7 +84,7 @@
     status: 'input_error',
     message: 'Please enter a number between 1 and 120.'
   },
-  source: 'form_error_display'
+  source: 'form_validation_error'
 }
 ```
 ### Clear Form Link ( Advanced Search )
@@ -100,26 +100,29 @@
 ### Search Form Start ( On first user interaction with form )
 ```
 {
-  action: 'change',
+  action: 'click',
   data: {
     formType: 'basic|advanced',
+    field: 'age', //This is the name of the field.
     status: 'start'
   },
-  source: 'age_input'
+  source: 'form_start'
 }
 ```
 ### Search Form Abandon 
 ```
 {
-  action: 'leave',
+  action: 'click',
   data: {
     formType: 'basic|advanced',
     status: 'abandon',
     field: 'age'
   },
+  source: 'form_abandon'
 }
 ```
 ### Search Form Abandon
+Is this the same as above
 ```
 {
   action: 'leave',
