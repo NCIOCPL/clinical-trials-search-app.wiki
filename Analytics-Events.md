@@ -59,10 +59,9 @@
 {
   action: 'click',
   data: {
-    formType: 'basic|advanced',
-    status: 'complete'
+    formType: 'basic|advanced'
   },
-  source: 'form_submission_success'
+  source: 'form_submission_complete'
 }
 ```
 #### error on form submission 
