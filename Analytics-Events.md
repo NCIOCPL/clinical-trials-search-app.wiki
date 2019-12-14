@@ -46,7 +46,7 @@
 # Click Events 
 ## Search Page
 
-### Search Form submission
+### Search Form
 
 #### form submission complete
 ```
@@ -59,7 +59,7 @@
   source: 'find_trials_button'
 }
 ```
-#### form has error on click
+#### error on form submission 
 ```
 {
   action: 'click',
@@ -71,6 +71,18 @@
   source: 'find_trials_button'
 }
 ```
+#### input validation error 
+```
+{
+  action: 'blur',
+  data: {
+    formType: 'basic|advanced',
+    field: 'age',
+    status: 'input_error',
+    message: 'Please enter a number between 1 and 120.'
+  },
+}
+```
 ### Clear Form Link ( Advanced Search )
 ```
 {
@@ -79,6 +91,39 @@
     formType: 'advanced'
   },
   source: 'clear_form_link'
+}
+```
+### Search Form Start ( On first user interaction with form )
+```
+{
+  action: 'change',
+  data: {
+    formType: 'basic|advanced',
+    status: 'start'
+  },
+  source: 'age_input'
+}
+```
+### Search Form Abandon 
+```
+{
+  action: 'leave',
+  data: {
+    formType: 'basic|advanced',
+    status: 'abandon',
+    field: 'age'
+  },
+}
+```
+### Search Form Abandon
+```
+{
+  action: 'leave',
+  data: {
+    formType: 'basic|advanced',
+    status: 'abandon',
+    field: 'age'
+  },
 }
 ```
 
