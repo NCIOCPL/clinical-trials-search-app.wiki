@@ -62,7 +62,7 @@
     formType: 'basic|advanced',
     status: 'complete'
   },
-  source: 'find_trials_button'
+  source: 'form_submission_success'
 }
 ```
 #### error on form submission 
@@ -71,22 +71,21 @@
   action: 'click',
   data: {
     formType: 'basic|advanced',
-    status: 'error',
-    message: 'attempted form submit with errors'
   },
-  source: 'find_trials_button'
+  source: 'form_submission_error'
 }
 ```
 #### input validation error 
 ```
 {
-  action: 'blur',
+  action: 'click',
   data: {
     formType: 'basic|advanced',
     field: 'age',
     status: 'input_error',
     message: 'Please enter a number between 1 and 120.'
   },
+  source: 'form_error_display'
 }
 ```
 ### Clear Form Link ( Advanced Search )
