@@ -59,7 +59,8 @@
 {
   action: 'click',
   data: {
-    formType: 'basic|advanced'
+    formType: 'basic|advanced',
+    wasScrolling: true
   },
   source: 'form_submission_complete'
 }
