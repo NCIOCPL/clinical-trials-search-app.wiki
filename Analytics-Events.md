@@ -34,6 +34,7 @@
 {
   action: 'pageLoad',
   data: {
+    formType: 'basic|advanced|<nothing>',
     nctId: 'NCTxxxxxxx',
   },
   page: 'trial_description'
