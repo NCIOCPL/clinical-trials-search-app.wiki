@@ -18,9 +18,6 @@
    1. `npm ci` to install packages from package-lock.json
    1. `CI=true npm test`
       * If the tests fail, **STOP**. Something is wrong. Tests should have been working in the feature branch before you started the build.
-5. (I don't think we should do this step --Bryan)`git checkout -b release/vX.YY.ZZZ`
-   * `X.YY.ZZZ` is the version you are creating. e.g. `0.12.4`.
-   * Please do not use `X.YY.ZZZ` literally or we _will_ laugh at you.
 6. Verify that the `version` property in `package.json` reflects the previous version.
    * So, if you're building `v0.12.4`, then the version property should have the value "0.12.3".
 7. Update the version by running `npm version VERSION`.
@@ -30,5 +27,6 @@
 10. `npm run build`
 11. `npm publish`
 12. Go to [the repo's package tab](https://github.com/NCIOCPL/clinical-trials-search-app/packages) and verify that the package has been published with the new version number.
+13. Release it. (e.g. github release, e.g. tag.) (One should argue that a release fires off a npm publish... and this should be done somewhere else)
 13. `cd ..`
 14. `rm -rf clinical-trials-search-app`
