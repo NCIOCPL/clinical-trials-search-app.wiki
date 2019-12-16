@@ -34,7 +34,7 @@
 {
   action: 'pageLoad',
   data: {
-    formType: 'basic|advanced|<nothing>',
+    formType: 'basic|advanced|custom|<nothing>',
     nctId: 'NCTxxxxxxx',
   },
   page: 'trial_description'
@@ -219,7 +219,7 @@ Is this the same as above
 #### Max Selection Limit Reached
 ```
 {
-  action: 'click'
+  action: 'click',
   source: 'print_selected_max_reached_button',
   data: {
     formType: 'basic|advanced',
@@ -227,4 +227,25 @@ Is this the same as above
 }
 ```
 
+## Details Page
 
+### Share with a Doctor - print
+```
+{
+  action: 'click',
+  source: 'print_share_button',
+  data: {
+    formType: 'basic|advanced|custom|<none>'
+  }
+}
+```
+### Share with a Doctor - email
+```
+{
+  action: 'click',
+  source: 'email_share_button',
+  data: {
+    formType: 'basic|advanced|custom|<none>'
+  }
+}
+```
