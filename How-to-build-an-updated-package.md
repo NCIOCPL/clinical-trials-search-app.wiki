@@ -26,7 +26,7 @@
 8. `git push -u origin BRANCH_NAME`
 10. `npm run build`
 11. `npm publish`
+12. `git push --tags` to push up the new tag.
 12. Go to [the repo's package tab](https://github.com/NCIOCPL/clinical-trials-search-app/packages) and verify that the package has been published with the new version number.
-13. Release it. (e.g. github release, e.g. tag.) (One should argue that a release fires off a npm publish... and this should be done somewhere else)
 13. `cd ..`
 14. `rm -rf clinical-trials-search-app`
