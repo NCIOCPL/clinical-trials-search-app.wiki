@@ -23,9 +23,9 @@
 7. Update the version by running `npm version VERSION`.
    * Depending on the which part of the version number is changing, `VERSION` will be one of the values, `major`, `minor`, or `patch`.
    * This command will create a new commit. You may use `git log` to verify that it succeeded.
-8. `git push -u origin BRANCH_NAME`
 10. `npm run build`
 11. `npm publish`
+8. `git push -u origin BRANCH_NAME`
 12. `git push --tags` to push up the new tag.
 12. Go to [the repo's package tab](https://github.com/NCIOCPL/clinical-trials-search-app/packages) and verify that the package has been published with the new version number.
 13. `cd ..`
