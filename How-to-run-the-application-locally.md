@@ -18,7 +18,19 @@
 1. `git clone https://github.com/NCIOCPL/clinical-trials-search-app`
 1. `cd clinical-trials-search-app`
 1. `git checkout BRANCH_NAME` where `BRANCH_NAME` is the branch you are building from.
-1. `<<<Some undefined configuration steps>>>`
+1. Make any needed configuration changes:
+   * Print service:
+     * In `public/index.html`, change the value of `printCacheEndpoint` to the server you'll be using.
+     * In `src/index.js`, change the value of `printCacheEndpoint` to the server you'll be using.
+     * In `src/views/ResultsPage/PrintModalContent.jsx`, find the line
+       ```javascript
+       window.location.href = `https://www.cancer.gov/CTS.Print/Display?printid=${data.printID}`;
+       ```
+       and change it to
+       ```javascript
+       window.location.href = `https://www-blue-dev.cancer.gov/CTS.Print/Display?printid=${data.printID}`
+       ```
 1. `npm ci`
-1. `npm start`
+1. `CTS_API_KEY=YOUR_API_KEY npm start`
+   * At this point, npm will remain running. If you need to run other commands, open a new terminal window.
 1. Browse to http://localhost:3000/about-cancer/treatment/clinical-trials/search
