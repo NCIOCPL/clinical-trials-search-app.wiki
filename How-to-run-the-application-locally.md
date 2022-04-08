@@ -26,10 +26,7 @@
        ```javascript
        window.location.href = `https://www.cancer.gov/CTS.Print/Display?printid=${data.printID}`;
        ```
-       and change it to
-       ```javascript
-       window.location.href = `https://www-blue-dev.cancer.gov/CTS.Print/Display?printid=${data.printID}`
-       ```
+       and change it to the same server name as the previous two.
 1. `npm ci`
 1. `CTS_API_KEY=YOUR_API_KEY npm start`
    * At this point, npm will remain running. If you need to run other commands, open a new terminal window.
