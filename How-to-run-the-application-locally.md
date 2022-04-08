@@ -10,7 +10,7 @@
   4. For the email address, enter your account's _public_ email address.
 * Node 12
   * If you're using [nvm](https://github.com/nvm-sh/nvm), you can run `nvm use 12`
-* A [Clinical Trial Search API key]()
+* A [Clinical Trial Search API key](https://clinicaltrialsapi.cancer.gov/signin)
 
 # Steps
 
