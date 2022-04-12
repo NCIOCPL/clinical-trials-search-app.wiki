@@ -30,4 +30,4 @@
 1. `npm ci`
 1. `CTS_API_KEY=YOUR_API_KEY npm start`
    * At this point, npm will remain running. If you need to run other commands, open a new terminal window.
-1. Browse to http://localhost:3000/about-cancer/treatment/clinical-trials/search
+1. Browse to http://localhost:3000
