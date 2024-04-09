@@ -11,9 +11,10 @@
 # Steps
 
 1. Create an empty directory.
-2. `git clone https://github.com/NCIOCPL/clinical-trials-search-app`
-3. `cd clinical-trials-search-app`
-4. `git checkout BRANCH_NAME` where `BRANCH_NAME` is the branch you are building from.
+2. `git clone https://github.com/NCIOCPL/<REPO-URL>`
+3. `cd <REPO-NAME`
+4. `git checkout BRANCH_NAME` where `BRANCH_NAME` is the branch you are building from. If this is off develop then develop. If this of an existing release branch then use the release branch e.g `release/vX.Y.Z`
+
 5. Run Tests
    1. `npm ci` to install packages from package-lock.json
    1. `CI=true npm test`
